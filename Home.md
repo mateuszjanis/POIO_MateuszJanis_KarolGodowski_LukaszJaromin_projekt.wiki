@@ -1,4 +1,4 @@
-# Poszukiwanie rojem robotów polega lokalizowania celu w nieznanych środowiskach przy użyciu dużej liczby współpracujących robotów. Istnieje klasa problemów wyszukiwania, w których celem jest znalezienie źródła lub celu o maksymalnej sile (często w obecności słabszych źródeł), przy czym każde źródło emituje sygnał zmieniający się przestrzennie.
+**Poszukiwanie rojem robotów** polega lokalizowania celu w nieznanych środowiskach przy użyciu dużej liczby współpracujących robotów. Istnieje klasa problemów wyszukiwania, w których celem jest znalezienie źródła lub celu o maksymalnej sile (często w obecności słabszych źródeł), przy czym każde źródło emituje sygnał zmieniający się przestrzennie.
 
 Potencjalne zastosowania obejmują lokalizację źródła wycieku gazu, śledzenie awarii reaktora jądrowego, śledzenie smug chemicznych oraz lokalizację źródeł pola magnetycznego i fal radiowych.
 
