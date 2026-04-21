@@ -11,10 +11,10 @@ W projekcie przedstawiono podejście do rozmieszczania oparte na polach potencja
 <img width="600" height="248" alt="image" src="https://github.com/user-attachments/assets/9027b9f7-eac6-4a37-83a9-16dd8cdc0570" />
 
 **Zalety**
-> prosty algorytm wyliczania kierunku i prędkości poruszania się robotów.
-> łatwa skalowalność.
-> brak potrzeby systemu nadrzędnego.
+* prosty algorytm wyliczania kierunku i prędkości poruszania się robotów.
+* łatwa skalowalność.
+* brak potrzeby systemu nadrzędnego.
 
 **Wady**
-> brak pewności pokrycia całej powierzchni.
-> efekt mocno zależny od ilości robotów.
+* brak pewności pokrycia całej powierzchni.
+* efekt mocno zależny od ilości robotów.
