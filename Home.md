@@ -1,7 +1,5 @@
-**Poszukiwanie rojem robotów** polega na lokalizowaniu celu w nieznanych środowiskach przy użyciu dużej liczby współpracujących robotów. Istnieje klasa problemów wyszukiwania, w których celem jest znalezienie źródła lub celu o maksymalnej sile (często w obecności słabszych źródeł), przy czym każde źródło emituje sygnał zmieniający się przestrzennie.
+**Zbiorowa eksploracja rojem robotów** 
 
-Potencjalne zastosowania obejmują lokalizację źródła wycieku gazu, śledzenie awarii reaktora jądrowego, śledzenie smug chemicznych oraz lokalizację źródeł pola magnetycznego i fal radiowych.
+Eksploracja rojem robotów polega na rozmieszczeniu robotów w regularnyej bądź nieregularnej siatce w całym środowisku. Rozmieszczenie takie może być wykorzystywane w celu monitorowania przestrzeni pod względem niebezpiecznych wycieków bądź utworzenia systemu naprowadzającego inne roboty.
 
-W takich zastosowaniach zdecentralizowane systemy robotów rojowych są uznawane za zapewniające wyższą efektywność realizacji misji, odporność na awarie oraz skalowalne pokrycie obszaru w porównaniu z zaawansowanymi systemami działającymi samodzielnie.
-
-<img width="640" height="426" alt="image" src="https://github.com/user-attachments/assets/6eb37d04-85ba-443c-8c87-a1c772527098" />
+<img width="1254" height="446" alt="image" src="https://github.com/user-attachments/assets/9caf3781-3de4-41fb-9f84-20e298daf4d8" />
