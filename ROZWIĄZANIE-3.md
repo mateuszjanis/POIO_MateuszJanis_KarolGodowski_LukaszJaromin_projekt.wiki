@@ -1,1 +1,1 @@
-Mobile Sensor Network Deployment using PotentialFields
+# Rozmieszczanie roju robotów przy pomocy pola potencjalnego
