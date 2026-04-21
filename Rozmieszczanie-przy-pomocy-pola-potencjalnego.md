@@ -4,18 +4,18 @@ Niniejsza praca rozpatruje problem rozmieszczania mobilnej sieci czujników w ni
 
 Takie sieci są zdolne do samorozmieszczania się. Rozpoczynając od zwartej konfiguracji początkowej, węzły sieci mogą rozproszyć się w taki sposób, aby zmaksymalizować obszar „pokryty” przez sieć.
 
-W niniejszej pracy przedstawiono podejście do rozmieszczania oparte na polach potencjalnych. Pola te są konstruowane w taki sposób, aby każdy węzeł był odpychany zarówno przez przeszkody, jak i przez inne węzły, co wymusza rozprzestrzenienie się sieci w całym środowisku. Zaproponowane podejście jest zarówno rozproszone, jak i skalowalne.
+W projekcie przedstawiono podejście do rozmieszczania oparte na polach potencjalnych. Pola te są konstruowane w taki sposób, aby każdy węzeł był odpychany zarówno przez przeszkody, jak i przez inne węzły, co wymusza rozprzestrzenienie się sieci w całym środowisku. Zaproponowane podejście jest zarówno rozproszone, jak i skalowalne.
 
 
-<img width="800" height="331" alt="image" src="https://github.com/user-attachments/assets/511c2717-4ffe-47bd-acbc-c4c18520d089" />
-<img width="800" height="319" alt="image" src="https://github.com/user-attachments/assets/00b489f1-38b0-46a9-911f-8f07fdca0dfb" />
-<img width="800" height="319" alt="image" src="https://github.com/user-attachments/assets/9027b9f7-eac6-4a37-83a9-16dd8cdc0570" />
+<img width="600" height="248" alt="image" src="https://github.com/user-attachments/assets/511c2717-4ffe-47bd-acbc-c4c18520d089" />
+<img width="600" height="248" alt="image" src="https://github.com/user-attachments/assets/00b489f1-38b0-46a9-911f-8f07fdca0dfb" />
+<img width="600" height="248" alt="image" src="https://github.com/user-attachments/assets/9027b9f7-eac6-4a37-83a9-16dd8cdc0570" />
 
-*Zalety*
->
->
->
-*Wady*
->
->
->
+**Zalety**
+> prosty algorytm wyliczania kierunku i prędkości poruszania się robotów.
+> łatwa skalowalność.
+> brak potrzeby systemu nadrzędnego.
+
+**Wady**
+> brak pewności pokrycia całej powierzchni.
+> efekt mocno zależny od ilości robotów.
