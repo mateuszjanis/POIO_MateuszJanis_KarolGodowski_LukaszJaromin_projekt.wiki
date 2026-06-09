@@ -1,9 +1,9 @@
 Projekt będzie realizować następujące funkcjonalności:
-> 1. Wybór ilości robotów.
-> 2. Wybór rozmieszczenia przeszkód.
-> 3. Zmiana prędkości robotów.
-> 4. Wybór początkowej pozycji robotów.
-> 5. Wizualizacja ruchu robotów i planszy po której się poruszają.
+> 1. Wybór ilości robotów oraz przeszkód.
+> 2. Wybór rozmieszczenia robotów oraz przeszkód.
+> 3. Wybór początkowej pozycji robotów.
+> 4. Wizualizacja ruchu robotów i planszy po której się poruszają.
+> 5. Wizualizacja wektorów poruszających się robotów oraz licznik ich ruchów.
 
 ***
 **Założenia**
